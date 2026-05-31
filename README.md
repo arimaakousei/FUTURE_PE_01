@@ -30,4 +30,4 @@ GlowNest Salon & Spa
 - Conversion-focused Writing
 
 ## Author
-Your Name
+Bhagyavi 
